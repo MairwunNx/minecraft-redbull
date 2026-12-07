@@ -5,7 +5,7 @@ plugins {
 
 val minecraft = "26.3"
 val loader = "0.20.1"
-val fabricApi = "0.167.0+26.3"
+val fabricApi = "0.169.0+26.3"
 val fabricKotlin = "1.14.4+kotlin.2.5.0"
 
 base {

@@ -6,7 +6,7 @@ plugins {
 }
 
 val minecraft = "26.3"
-val neoforgeVersion = "26.3.0.118"
+val neoforgeVersion = "26.3.0.119"
 
 val core = project(":core")
 val modcore = project(":modcore")
