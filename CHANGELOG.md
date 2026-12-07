@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub, Modrinth, and Hangar.
 
+## 1.9.4
+
+- 📦 **Built on the newest platforms:** Paper API 26.3 build 273, NeoForge 26.3.0.119, and Fabric API 0.169.0, with Kotlin 2.5.0 and Plan’s API 5.9-R1.5. The Fabric mod now needs Fabric Language Kotlin 1.14.4 or newer. Nothing changes in the game.
+
 ## 1.9.3
 
 - 📦 **Built on the newest platforms:** Paper API 26.3 build 271, NeoForge 26.3.0.118, and Fabric API 0.167.0, with Gradle 9.9.3 and Plan’s API 5.9-R1.4. Nothing changes in the game.
