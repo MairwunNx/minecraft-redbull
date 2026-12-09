@@ -1,0 +1,35 @@
+name: ctxray
+
+on:
+  push:
+    paths: &agent-files
+      - CLAUDE.md
+      - AGENTS.md
+      - GEMINI.md
+      - .claude/**
+      - .agents/**
+      - .cursor/**
+      - .gemini/**
+      - .opencode/**
+      - .mcp.json
+      - ctxray.config.ts
+      - ctxray.lock
+      - "**/*.ctxray.ts"
+  pull_request:
+    paths: *agent-files
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ctxray:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: MairwunNx/ctxray-action@v0
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ctxray-report
+          path: .ctxray/report

@@ -121,3 +121,4 @@ runs/
 # Kotlin compiler caches
 .kotlin/
 release-notes.md
+.ctxray/

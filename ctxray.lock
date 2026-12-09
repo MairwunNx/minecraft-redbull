@@ -1,0 +1,184 @@
+{
+  "lockfileVersion": 1,
+  "harnesses": {
+    "claude-code": {
+      "source": "registry",
+      "range": "stable",
+      "version": "2.1.332",
+      "platforms": {
+        "darwin-arm64": {
+          "package": "@anthropic-ai/claude-code-darwin-arm64@2.1.332",
+          "integrity": "sha512-L/F5mypyB7SK59cesiAqGv1bVNd+8xTn0LF5kV6EGL6UMhofVJMFlokhDRoxNzANNC5i/5JdzfJyDOKUbZObiA=="
+        },
+        "darwin-x64": {
+          "package": "@anthropic-ai/claude-code-darwin-x64@2.1.332",
+          "integrity": "sha512-i0GV2ejBOeHMXs+XPCd1IaJj1GV3VdZl8hiQD6hLMR/N7f4Nt8q4Edj1GYJCKXPLJa/zsE9Uv6r9rZ/ldVFQPQ=="
+        },
+        "linux-x64-glibc": {
+          "package": "@anthropic-ai/claude-code-linux-x64@2.1.332",
+          "integrity": "sha512-f4JWhzwYutJIHScC7/dYOPX6s28tt7ZADhsOi8zwOHq5fFPEuUeChh2NMfinSg0GrUckYxaeebC4h0DqiKzLcw=="
+        },
+        "linux-x64-musl": {
+          "package": "@anthropic-ai/claude-code-linux-x64-musl@2.1.332",
+          "integrity": "sha512-QoQzwipnqRAdBKDAJNJ2Qvl37G6x8nCugfOQa+nuMcGIRgGEOLeWoq3pTLMQRScL37estAQBGH9ygR3WFVbIfw=="
+        },
+        "linux-arm64-glibc": {
+          "package": "@anthropic-ai/claude-code-linux-arm64@2.1.332",
+          "integrity": "sha512-BlHNEtK38KBPWU31F4lUSS9sHclCyfWbThT1CErvxxH8+XcljYLZlQwdyXBkTD62rw1TgfE1u1a+quMWS0NSJg=="
+        },
+        "linux-arm64-musl": {
+          "package": "@anthropic-ai/claude-code-linux-arm64-musl@2.1.332",
+          "integrity": "sha512-jdjkkJLfAQ9M1HbT05tZHQpGNZUEPUebYwW/xpiMypZddB0lNlHlB9mXfOVV/UUPO0JCghj1NSQjxhhJc4L4CA=="
+        },
+        "win32-x64": {
+          "package": "@anthropic-ai/claude-code-win32-x64@2.1.332",
+          "integrity": "sha512-BqPm3Fqw8LqRooC8QZUVAfaepl+jNb7JV1yp1atCyoU6kpm1CZ7z/6+IUHsrD8ljq/K2yb13obMw0mo3BA5dzw=="
+        },
+        "win32-arm64": {
+          "package": "@anthropic-ai/claude-code-win32-arm64@2.1.332",
+          "integrity": "sha512-rd2vER0bvylh1FHmXH/xC0SjoSF6RCsP+ezmDPR6qJLn+Mm4qfmBNC2JYfAH6KmrYq6u0O8m8YL/R95yAMgNvA=="
+        }
+      }
+    },
+    "codex": {
+      "source": "registry",
+      "range": "latest",
+      "version": "0.175.0",
+      "platforms": {
+        "darwin-arm64": {
+          "package": "@openai/codex@0.175.0-darwin-arm64",
+          "integrity": "sha512-+v4q0Nr+JAyyqrJGOcQGmJ64Tqcg7FK7bw2XnMNQQ6AGRxwaMUuXi4p9HUjfuC9C31ddnGrfVuiYftQq/QEQ1g=="
+        },
+        "darwin-x64": {
+          "package": "@openai/codex@0.175.0-darwin-x64",
+          "integrity": "sha512-u/qlP419Xjey2dNCBKqazvlRJAf9UTwnlollNYd8WQVWNg4FQ7wod5wguPGzFGiuxlCRCa2g4mIg0l8c427AQw=="
+        },
+        "linux-x64-glibc": {
+          "package": "@openai/codex@0.175.0-linux-x64",
+          "integrity": "sha512-Kl0Q6Kb+1/bNJn9p7N08e4bnW0S3vHQVzzJkVOMgamm8CNLs7EqjSb2sNu39LZmR3OibyLWJTakj21trlj99sg=="
+        },
+        "linux-x64-musl": {
+          "package": "@openai/codex@0.175.0-linux-x64",
+          "integrity": "sha512-Kl0Q6Kb+1/bNJn9p7N08e4bnW0S3vHQVzzJkVOMgamm8CNLs7EqjSb2sNu39LZmR3OibyLWJTakj21trlj99sg=="
+        },
+        "linux-arm64-glibc": {
+          "package": "@openai/codex@0.175.0-linux-arm64",
+          "integrity": "sha512-R92W06UmBMX8NaLnTFkytxO9jSvZYdNdTSqR1PGHwnuXa8Zb4slupDtOsw6RHWv9rMjHu8PUITqETi7fT2coAQ=="
+        },
+        "linux-arm64-musl": {
+          "package": "@openai/codex@0.175.0-linux-arm64",
+          "integrity": "sha512-R92W06UmBMX8NaLnTFkytxO9jSvZYdNdTSqR1PGHwnuXa8Zb4slupDtOsw6RHWv9rMjHu8PUITqETi7fT2coAQ=="
+        },
+        "win32-x64": {
+          "package": "@openai/codex@0.175.0-win32-x64",
+          "integrity": "sha512-m5YCGmkfS6hGCmeuibojoIjSPfpklLeiCsp3JVXtq4+dshlMAc1cX+jJ1SNVet5hSCNvO1/GantvXjbJazZJPQ=="
+        },
+        "win32-arm64": {
+          "package": "@openai/codex@0.175.0-win32-arm64",
+          "integrity": "sha512-W7DPRnh7X9w35jKTv3Rn5cZP3bR3jR0ddGpxA4lbCTL7ctRsXJya+NBBnCJwBkBEVNuta1Pzh2FbcRgoh1gJFA=="
+        }
+      }
+    },
+    "cursor-cli": {
+      "source": "registry",
+      "range": "latest",
+      "version": "2026.12.04-3564be9",
+      "platforms": {
+        "darwin-arm64": {
+          "package": "https://downloads.cursor.com/lab/2026.12.04-3564be9/darwin/arm64/agent-cli-local-package.tar.gz",
+          "integrity": "sha256-BrJUfuwWyywB9GLCJEg8I1PODBHZqRkRuy48brUd+BM="
+        },
+        "darwin-x64": {
+          "package": "https://downloads.cursor.com/lab/2026.12.04-3564be9/darwin/x64/agent-cli-local-package.tar.gz",
+          "integrity": "sha256-kMAX2R2iv9DLVIIgs/M6voOjmae+aZhDlq/AaSMjMEU="
+        },
+        "linux-x64-glibc": {
+          "package": "https://downloads.cursor.com/lab/2026.12.04-3564be9/linux/x64/agent-cli-local-package.tar.gz",
+          "integrity": "sha256-ppluhr0B0WDbR735K258g6BKHmgaShb/qI4R/lYdW9M="
+        },
+        "linux-arm64-glibc": {
+          "package": "https://downloads.cursor.com/lab/2026.12.04-3564be9/linux/arm64/agent-cli-local-package.tar.gz",
+          "integrity": "sha256-Pw3EaVoJvthPuiQNUIGqHy9qK4VxYBISZfuyMUxtrJM="
+        }
+      }
+    },
+    "gemini-cli": {
+      "source": "registry",
+      "range": "latest",
+      "version": "0.73.0",
+      "platforms": {
+        "darwin-arm64": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "darwin-x64": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "linux-x64-glibc": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "linux-x64-musl": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "linux-arm64-glibc": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "linux-arm64-musl": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "win32-x64": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        },
+        "win32-arm64": {
+          "package": "@google/gemini-cli@0.73.0",
+          "integrity": "sha512-g5hKCU8IxLlS8PTDfyd91jkEO9t5hM64jgaHqit0EILvb5XPpamR271DTwF8I1eWsJ1z189DeM9kd0hiCGCtCQ=="
+        }
+      }
+    },
+    "opencode": {
+      "source": "registry",
+      "range": "latest",
+      "version": "1.19.6",
+      "platforms": {
+        "darwin-arm64": {
+          "package": "opencode-darwin-arm64@1.19.6",
+          "integrity": "sha512-GZjEsOTlr/e8fUF+lsFtTJGNIyHfUZcN9+iN6uXAbsH6t1PJABZrWE+5Lu2raX7g/EUXXCCB9NJ9L0AyMcWkKA=="
+        },
+        "darwin-x64": {
+          "package": "opencode-darwin-x64@1.19.6",
+          "integrity": "sha512-70AIcsjh9ywsh+cuRmSkMziKm/doJ0u9J/5BvU/ZCBpRYPWlKupGNWFRNua3xfjMqSjGuAmbQI2HjFpN+1OPyg=="
+        },
+        "linux-x64-glibc": {
+          "package": "opencode-linux-x64@1.19.6",
+          "integrity": "sha512-SUQS023u46+2+wMUej1Cm8VSFpHUd2c6cO4m2r7suRaCgrdIjR1iXr7ebl31xb/gHzaYS65xnj1fxRqHpzhU1A=="
+        },
+        "linux-x64-musl": {
+          "package": "opencode-linux-x64-musl@1.19.6",
+          "integrity": "sha512-8hpOy4jogGewFDKDIyh4sLiDKsMKYmP0s6Y5xh2EgVgAkIjvj9sftxw2s9u6Ah4xKoUZ9nbu1Zbf4K03jL4qmg=="
+        },
+        "linux-arm64-glibc": {
+          "package": "opencode-linux-arm64@1.19.6",
+          "integrity": "sha512-WnlZe6BgxKMeauniWrfiKNSq2tkz4FGwAdsBMeN5WPwsxURVu6Qm2eQuv1SvmJYGEmNKxyVfX3m1worvcP+c9Q=="
+        },
+        "linux-arm64-musl": {
+          "package": "opencode-linux-arm64-musl@1.19.6",
+          "integrity": "sha512-mEKapEaz3mYXj27b2qXQT0da7whVAMr0hojM1EO7O4wo63XiJnTUVnMj6C3B6vh8yo5Y7ONFwpFq/264+4FCyQ=="
+        },
+        "win32-x64": {
+          "package": "opencode-windows-x64@1.19.6",
+          "integrity": "sha512-qCh34hNhX4yaNmOfXZXjxbai5Y/HXgTgWKaTk/5TfDEAs+0QWr9OFiebJU/J3tvZnCLktjsEMAXJsoYwKI2mxg=="
+        },
+        "win32-arm64": {
+          "package": "opencode-windows-arm64@1.19.6",
+          "integrity": "sha512-vs0YKh09rQyDcr5bro3WL3MewGVT5EuPr990RtJFMk7o1fmUeGHAMlpMn42m50GsQpBEjRhG6JWbP5QEp7Mpvw=="
+        }
+      }
+    }
+  }
+}
