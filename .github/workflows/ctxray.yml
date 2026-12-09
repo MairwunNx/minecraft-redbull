@@ -2,6 +2,7 @@ name: ctxray
 
 on:
   push:
+    branches: ["**"]
     paths: &agent-files
       - CLAUDE.md
       - AGENTS.md
