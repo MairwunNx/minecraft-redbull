@@ -1,23 +1,21 @@
-![Red Bull](https://img.shields.io/badge/Red_Bull-%23E30613.svg?style=for-the-badge&logo=red-bull&logoColor=white)
-
 <p align="center"><img alt="Red Bull: 26 real cans for Paper, Fabric, and NeoForge" src="https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/social-preview.png" width="100%"></p>
 
 > I’m a fan of Red Bull – the best energy drinks in the world. They give me energy and a good mood for the whole day, so I dedicated this project to them.
 
-🥫 **Red Bull** brings 26 real cans into survival, as a plugin for Paper servers or a mod for Fabric and NeoForge. You brew taurine from bull bile, fill cans at a crafting table, hunt the rarest editions in chests, and fly on their wiiings. Four cans too fast, and your heart gives out.
+**Red Bull** brings 26 real cans into survival, as a plugin for Paper servers or a mod for Fabric and NeoForge. You brew taurine from bull bile, fill cans at a crafting table, hunt the rarest editions in chests, and fly on their wiiings. Four cans too fast, and your heart gives out.
 
 ## What you get
 
-- 🥫 **26 real cans:** Original, Sugarfree, Zero, and the Editions from Red to Spring, each with its own buffs, a flavour, and a slogan.
-- 🧪 **A chemistry chain:** cows drop bull bile, a brewing stand turns it into crude taurine, a furnace evaporates that into taurine, and a crafting table fills an empty can.
-- 🗺️ **Cans to find:** most Editions also turn up in chests of their biomes, and four legends turn up nowhere else. A wandering trader brings a can or two, and now and then your fishing rod pulls one out of the water.
-- 🪽 **Real wiiings:** a can with wings launches you and lets you glide like an elytra, from 16 seconds to over a minute.
-- 💓 **A price for it:** caffeine builds up. Two cans make you jittery, three bring a crash, and the fourth within five minutes kills you. Two cans also keep you out of bed.
-- 📖 **A collection:** `/redbull` shows every can you have held and question marks for the rest.
-- 🏆 **Six advancements** in a Red Bull tab: Gives You Wings, Sugar Pit, On the Edge, Legend, and Collector.
-- 🌍 **Every player reads their own language:** English, Russian, German, Spanish, and Portuguese, in the resource pack the plugin sends on join or inside the mods.
-- 🤖 **Allay knows the recipes:** with [Allay](https://github.com/allay-ai/minecraft), the AI helper, on the server, ask `/ask how do I make a Cherry Edition?` and it answers from Red Bull itself, on Paper, Fabric, and NeoForge. Without Allay nothing changes.
-- 📈 **Your numbers in WorldAPI and Plan:** with [WorldAPI](https://github.com/MairwunNx/minecraft-worldapi) on a Paper server, `/extensions/redbull` serves the cans each player drank, by kind too, their caffeine, overdose deaths, and flight on Red Bull wings, with a board for each. [Plan](https://github.com/plan-player-analytics/Plan) shows the same on each player’s page and the server’s, and [`redbull.json`](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull.json) draws it all in Grafana. Without either nothing changes.
+- **26 real cans:** Original, Sugarfree, Zero, and the Editions from Red to Spring, each with its own buffs, a flavour, and a slogan.
+- **A chemistry chain:** cows drop bull bile, a brewing stand turns it into crude taurine, a furnace evaporates that into taurine, and a crafting table fills an empty can.
+- **Cans to find:** most Editions also turn up in chests of their biomes, and four legends turn up nowhere else. A wandering trader brings a can or two, and now and then your fishing rod pulls one out of the water.
+- **Real wiiings:** a can with wings launches you and lets you glide like an elytra, from 16 seconds to over a minute.
+- **A price for it:** caffeine builds up. Two cans make you jittery, three bring a crash, and the fourth within five minutes kills you. Two cans also keep you out of bed.
+- **A collection:** `/redbull` shows every can you have held and question marks for the rest.
+- **Six advancements** in a Red Bull tab: Red Bull for your first can, then Gives You Wings, Sugar Pit, On the Edge, Legend, and Collector.
+- **Every player reads their own language:** English, Russian, German, Spanish, and Portuguese, in the resource pack the plugin sends on join or inside the mods.
+- **Allay knows the recipes:** with [Allay](https://github.com/allay-ai/minecraft), the AI helper, on the server, ask `/ask how do I make a Cherry Edition?` and it answers from Red Bull itself, on Paper, Fabric, and NeoForge. Without Allay nothing changes.
+- **Your numbers in WorldAPI and Plan:** with [WorldAPI](https://github.com/MairwunNx/minecraft-worldapi) on a Paper server, `/extensions/redbull` serves the cans each player drank, by kind too, their caffeine, overdose deaths, and flight on Red Bull wings, with a board for each. [Plan](https://github.com/plan-player-analytics/Plan) shows the same on each player’s page and the server’s, and [`redbull.json`](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull.json) draws it all in Grafana. Without either nothing changes.
 
 ## Screenshots
 
@@ -156,4 +154,4 @@ Source code and issues live on [GitHub](https://github.com/MairwunNx/minecraft-r
 - **[minecraft-exporter](https://github.com/MairwunNx/minecraft-exporter)** – Prometheus metrics from WorldAPI.
 - **[minecraft-grafana](https://github.com/MairwunNx/minecraft-grafana)** – the Grafana dashboard for WorldAPI.
 
-> 🫡 Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
+Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
