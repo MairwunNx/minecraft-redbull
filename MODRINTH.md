@@ -1,3 +1,5 @@
+![Red Bull](https://img.shields.io/badge/Red_Bull-%23E30613.svg?style=for-the-badge&logo=red-bull&logoColor=white)
+
 <p align="center"><img alt="Red Bull: 26 real cans for Paper, Fabric, and NeoForge" src="https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/social-preview.png" width="100%"></p>
 
 > I’m a fan of Red Bull – the best energy drinks in the world. They give me energy and a good mood for the whole day, so I dedicated this project to them.

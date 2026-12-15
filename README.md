@@ -1,3 +1,5 @@
+![Red Bull](https://img.shields.io/badge/Red_Bull-%23E30613.svg?style=for-the-badge&logo=red-bull&logoColor=white)
+
 <p align="center"><img alt="Red Bull: 26 real cans for Paper, Fabric, and NeoForge" src="https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/social-preview.png" width="100%"></p>
 
 > [!NOTE]
@@ -20,10 +22,6 @@
 **Red Bull** brings 26 real cans into survival, as a plugin for Paper servers or a mod for Fabric and NeoForge. You brew taurine from bull bile, fill cans at a crafting table, hunt the rarest editions in chests, and fly on their wiiings. Four cans too fast, and your heart gives out.
 
 [Русская версия](https://github.com/MairwunNx/minecraft-redbull/blob/master/README.RU.md)
-
-[![Play on Moonlands: pure vanilla, hard mobs, AI, claims. minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/og-adv-image.png)](https://minecraft.mairwunnx.com)
-
-Red Bull runs on Moonlands, my hard survival server with friends. Join at `minecraft.mairwunnx.com`, kill a few cows, and earn your first can.
 
 ## What you get
 
@@ -159,6 +157,10 @@ Then type `/redbull`, take a can, and drink it. `/redbull give <item> [player] [
 - The can art grew from a fan pixel-art Red Bull can shared on Reddit. I don’t know its author.
 - Taurine’s texture is Mekanism’s salt, © Aidan C. Brady and contributors, under the [MIT license](LICENSES/Mekanism.txt).
 - Red Bull and “Red Bull gives you wings” are trademarks of Red Bull GmbH. This is a fan project, not made or endorsed by Red Bull.
+
+## Try it live
+
+Red Bull runs on Moonlands, my hard survival server. Join at `minecraft.mairwunnx.com`, kill a few cows, and earn your first can.
 
 ## Related projects
 

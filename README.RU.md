@@ -1,3 +1,5 @@
+![Red Bull](https://img.shields.io/badge/Red_Bull-%23E30613.svg?style=for-the-badge&logo=red-bull&logoColor=white)
+
 <p align="center"><img alt="Red Bull: 26 настоящих банок для Paper, Fabric и NeoForge" src="https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/social-preview.png" width="100%"></p>
 
 > [!NOTE]
@@ -20,10 +22,6 @@
 **Red Bull** добавляет в выживание 26 настоящих банок — плагином для серверов Paper или модом для Fabric и NeoForge. Вы варите таурин из бычьей желчи, наполняете банки на верстаке, ищете самые редкие выпуски в сундуках и летаете на их крыльях. Четыре банки слишком быстро — и сердце не выдержит.
 
 [English version](https://github.com/MairwunNx/minecraft-redbull/blob/master/README.md)
-
-[![Играйте на Moonlands: чистая ваниль, сложные мобы, ИИ, приваты. ru.minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/minecraft-redbull/master/media/og-adv-image.ru.png)](https://minecraft.mairwunnx.com)
-
-Red Bull работает на Moonlands — моём сервере со сложным выживанием для друзей. Заходите на `ru.minecraft.mairwunnx.com` из России или на `minecraft.mairwunnx.com` откуда угодно, добудьте желчь и заработайте первую банку.
 
 ## Возможности
 
@@ -159,6 +157,10 @@ Red Bull работает на Moonlands — моём сервере со сло
 - Рисунок банки вырос из фанатского пиксель-арта Red Bull с Reddit. Автора я не знаю.
 - Текстура таурина — соль из Mekanism, © Aidan C. Brady и участники, по [лицензии MIT](LICENSES/Mekanism.txt).
 - Red Bull и «Red Bull окрыляет» — товарные знаки Red Bull GmbH. Это фанатский проект, Red Bull его не делал и не одобрял.
+
+## Попробовать вживую
+
+Red Bull работает на Moonlands, моём хардкорном выживании. Заходите на `ru.minecraft.mairwunnx.com` из России или на `minecraft.mairwunnx.com` откуда угодно, добудьте желчь и заработайте первую банку.
 
 ## Другие проекты
 
