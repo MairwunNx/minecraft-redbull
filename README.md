@@ -183,4 +183,4 @@ Red Bull runs on Moonlands, my hard survival server. Join at `minecraft.mairwunn
 - **bStats.** The Paper plugin sends bStats anonymous usage counts: cans drunk, caffeine, overdose deaths, and flight. `metrics: false` in `config.yml` turns it off.
 - No generative AI, paid features, ads, or flashing lights.
 
-Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
