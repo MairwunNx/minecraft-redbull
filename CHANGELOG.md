@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub, Modrinth, and Hangar.
 
+## 1.9.6
+
+- 📦 **Built on the newest platforms:** Fabric API 0.170.0, with NeoForm 26.3-2 and ModDevGradle 2.0.151. Nothing changes in the game.
+
 ## 1.9.5
 
 - 📦 **Built on the newest platforms:** Paper API 26.3 build 277 and Fabric API 0.169.4, with Gradle 9.9.4. Nothing changes in the game.
