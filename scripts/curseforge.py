@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 import uuid
@@ -22,17 +23,32 @@ from pathlib import Path
 HOSTS = {"plugin": "https://dev.bukkit.org", "mod": "https://minecraft.curseforge.com"}
 AGENT = "MairwunNx/minecraft (github.com/MairwunNx)"
 LOADERS = {"fabric": "Fabric", "neoforge": "NeoForge"}
+RETRY_AFTER = (60, 180, 300)
+RETRY_GET = {403, 429, 500, 502, 503, 504}
+RETRY_POST = {403, 429, 502, 503, 504}
 
 
 def request(url, token, body=None, content_type=None):
+    """One call to CurseForge's API, tried again after RETRY_AFTER seconds when Cloudflare blocks it or CurseForge is
+    down: it blocked GitHub's runner once (403), and a later try usually gets through. An upload is tried again only on
+    answers that mean it never arrived, so a file can't land twice."""
     headers = {"User-Agent": AGENT, "X-Api-Token": token}
     if content_type:
         headers["Content-Type"] = content_type
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=headers), timeout=300) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        sys.exit(f"{url}: {error.code} {error.read().decode(errors='replace')}")
+    again = RETRY_GET if body is None else RETRY_POST
+    for wait in (*RETRY_AFTER, None):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=headers), timeout=300) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if wait is None or error.code not in again:
+                sys.exit(f"{url}: {error.code} {error.read().decode(errors='replace')}")
+            print(f"{url}: {error.code}, trying again in {wait} s", file=sys.stderr)
+        except urllib.error.URLError as error:
+            if wait is None or body is not None:
+                sys.exit(f"{url}: {error.reason}")
+            print(f"{url}: {error.reason}, trying again in {wait} s", file=sys.stderr)
+        time.sleep(wait)
 
 
 def version_ids(host, token, kind, game, loader, java):
