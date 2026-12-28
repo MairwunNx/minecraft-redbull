@@ -4,7 +4,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 
 ## 1.9.7
 
-- 📦 **Built on the newest platforms:** Paper API 26.3 build 278. Nothing changes in the game.
+- 📦 **Built on the newest platforms:** Paper API 26.3 build 278, with ModDevGradle 2.0.152. Nothing changes in the game.
 
 ## 1.9.6
 
