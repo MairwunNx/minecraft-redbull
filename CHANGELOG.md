@@ -2,9 +2,11 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub, Modrinth, and Hangar.
 
-## 1.9.7
+## 1.10.0
 
-- 📦 **Built on the newest platforms:** Paper API 26.3 build 278, with ModDevGradle 2.0.152. Nothing changes in the game.
+- 🎮 **Runs on Minecraft 26.4.1:** Paper 26.4.1 (build 93, still on Paper’s beta channel), NeoForge 26.4.1.7-beta, and Fabric with Fabric API 0.170.1 and Fabric Language Kotlin 1.14.4. Servers and players move to 26.4.1 with it, and 1.9.6 stays on the stores for 26.3. The cans, recipes, and rules are the same.
+- ⌨️ **`/redbull give` on the mods:** the item names it offers now come with the command, as the game’s own suggestions do since 26.4, so they show at once.
+- 📦 **Built on the newest platforms:** ModDevGradle 2.0.152.
 
 ## 1.9.6
 

@@ -2,7 +2,7 @@ name: RedBull
 version: '${version}'
 main: ru.mairwunnx.redbull.paper.RedBullPlugin
 bootstrapper: ru.mairwunnx.redbull.paper.RedBullBootstrap
-api-version: '26.3'
+api-version: '26.4.1'
 load: POSTWORLD
 authors: [ MairwunNx ]
 description: "Red Bull in survival: brew taurine from bull bile, fill 26 real cans, find the rarest in chests, and fly on their wiiings. Four cans too fast, and the heart gives out."

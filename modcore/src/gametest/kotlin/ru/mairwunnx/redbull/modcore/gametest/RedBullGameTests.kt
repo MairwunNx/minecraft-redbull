@@ -1,6 +1,7 @@
 package ru.mairwunnx.redbull.modcore.gametest
 
 import com.mojang.datafixers.util.Either
+import net.minecraft.commands.CommandSourceStack
 import net.minecraft.core.Direction
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.contents.TranslatableContents
@@ -726,20 +727,25 @@ class RedBullGameTests {
   fun commandsGiveAndShowCaffeine(helper: GameTestHelper) {
     val player = player(helper)
     val server = helper.level.server
-    val dispatcher = server.commands.dispatcher
-    val console = server.createCommandSourceStack().withSuppressedOutput()
-    equal(helper, dispatcher.execute("redbull give cherry ${player.plainTextName} 3", console), 3, "the cans given")
+    // The command's result, or null when it didn't run or failed. Since 26.4 the server keeps its dispatcher to itself.
+    fun run(command: String, source: CommandSourceStack): Int? {
+      var result: Int? = null
+      server.commands.performPrefixedCommand(source.withCallback { success, value -> result = value.takeIf { success } }, command)
+      return result
+    }
+    val console = server.createCommandSourceStack(helper.level).withSuppressedOutput()
+    equal(helper, run("redbull give cherry ${player.plainTextName} 3", console), 3, "the cans given")
     equal(helper, player.inventory.countItem(can("cherry")), 3, "cherry cans in the inventory")
     helper.assertTrue("cherry" in Collected.of(player), "a given can joins the collection")
-    equal(helper, dispatcher.execute("redbull give winged_can ${player.plainTextName}", console), 0, "the winged can is gone")
+    equal(helper, run("redbull give winged_can ${player.plainTextName}", console), 0, "the winged can is gone")
 
     Caffeines.set(player, Caffeine(42.5, Caffeines.clock(player)))
-    equal(helper, dispatcher.execute("redbull caffeine ${player.plainTextName}", console), 42, "caffeine")
+    equal(helper, run("redbull caffeine ${player.plainTextName}", console), 42, "caffeine")
 
     val own = player.createCommandSourceStack().withSuppressedOutput()
-    val refused = runCatching { dispatcher.execute("redbull give cherry", own) }.isFailure
+    val refused = run("redbull give cherry", own) == null
     helper.assertTrue(refused, "a player without operator rights gives nothing")
-    equal(helper, dispatcher.execute("redbull", own), 1, "anyone opens the collection")
+    equal(helper, run("redbull", own), 1, "anyone opens the collection")
     helper.assertTrue(player.containerMenu is Menu.View, "the collection is open")
     helper.succeed()
   }

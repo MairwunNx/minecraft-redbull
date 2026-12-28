@@ -5,8 +5,8 @@ plugins {
   id("net.neoforged.moddev")
 }
 
-val minecraft = "26.3"
-val neoforgeVersion = "26.3.0.119"
+val minecraft = "26.4.1"
+val neoforgeVersion = "26.4.1.7-beta"
 
 val core = project(":core")
 val modcore = project(":modcore")

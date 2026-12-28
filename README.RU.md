@@ -11,9 +11,9 @@
   <a href="https://hangar.papermc.io/MairwunNx/RedBull"><img alt="Hangar" src="https://img.shields.io/hangar/dt/RedBull?label=Hangar&color=1E88E5"></a>
   <a href="https://www.curseforge.com/projects/1766151"><img alt="CurseForge for Paper" src="https://img.shields.io/curseforge/dt/1766151?logo=curseforge&label=CurseForge%20for%20Paper&color=F16436"></a>
   <a href="https://www.curseforge.com/projects/1766201"><img alt="CurseForge for Fabric &amp; NeoForge" src="https://img.shields.io/curseforge/dt/1766201?logo=curseforge&label=CurseForge%20for%20Fabric%20%26%20NeoForge&color=F16436"></a>
-  <img alt="Paper 26.3" src="https://img.shields.io/badge/Paper-26.3-F7CF0D">
-  <img alt="Fabric 26.3" src="https://img.shields.io/badge/Fabric-26.3-DBD0B4">
-  <img alt="NeoForge 26.3" src="https://img.shields.io/badge/NeoForge-26.3-D7742F">
+  <img alt="Paper 26.4.1" src="https://img.shields.io/badge/Paper-26.4.1-F7CF0D">
+  <img alt="Fabric 26.4.1" src="https://img.shields.io/badge/Fabric-26.4.1-DBD0B4">
+  <img alt="NeoForge 26.4.1" src="https://img.shields.io/badge/NeoForge-26.4.1-D7742F">
   <img alt="Java 25" src="https://img.shields.io/badge/Java-25-E76F00">
   <a href="https://github.com/MairwunNx/minecraft-redbull/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/MairwunNx/minecraft-redbull/build.yml?branch=master&label=build"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/MairwunNx/minecraft-redbull"></a>
@@ -142,11 +142,11 @@
 
 ## Как начать
 
-**Сервер Paper.** Скачайте плагин с [Modrinth](https://modrinth.com/plugin/minecraft-redbull), [Hangar](https://hangar.papermc.io/MairwunNx/RedBull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-paper.jar) и положите в `plugins/` сервера Paper 26.3 на Java 25. Игроки получат ресурс-пак при входе. Без него банки показываются как отсутствующая текстура. В `config.yml` можно включить или выключить пак, передозировку, крылья и bStats, указать свой адрес для пака, изменить шансы желчи и сундуков и выбрать, как объявляется сахарная яма: счётом, как комбо в игре, или самочувствием.
+**Сервер Paper.** Скачайте плагин с [Modrinth](https://modrinth.com/plugin/minecraft-redbull), [Hangar](https://hangar.papermc.io/MairwunNx/RedBull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-paper.jar) и положите в `plugins/` сервера Paper 26.4.1 на Java 25. Игроки получат ресурс-пак при входе. Без него банки показываются как отсутствующая текстура. В `config.yml` можно включить или выключить пак, передозировку, крылья и bStats, указать свой адрес для пака, изменить шансы желчи и сундуков и выбрать, как объявляется сахарная яма: счётом, как комбо в игре, или самочувствием.
 
-**Fabric.** Поставьте мод с [Modrinth](https://modrinth.com/mod/minecraft-redbull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-fabric.jar) вместе с [Fabric API](https://modrinth.com/mod/fabric-api) и [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) для Minecraft 26.3 — и на клиент, и на сервер.
+**Fabric.** Поставьте мод с [Modrinth](https://modrinth.com/mod/minecraft-redbull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-fabric.jar) вместе с [Fabric API](https://modrinth.com/mod/fabric-api) и [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) для Minecraft 26.4.1 — и на клиент, и на сервер.
 
-**NeoForge.** Поставьте мод с [Modrinth](https://modrinth.com/mod/minecraft-redbull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-neoforge.jar) для NeoForge 26.3 — и на клиент, и на сервер. Больше ничего не нужно.
+**NeoForge.** Поставьте мод с [Modrinth](https://modrinth.com/mod/minecraft-redbull) или [GitHub](https://github.com/MairwunNx/minecraft-redbull/releases/latest/download/redbull-neoforge.jar) для NeoForge 26.4.1 — и на клиент, и на сервер. Больше ничего не нужно.
 
 Модам не нужен ресурс-пак: текстуры и языки лежат внутри. Их настройки — в `config/redbull.toml`, с теми же переключателями, что у плагина, кроме пака.
 

@@ -17,6 +17,7 @@ import org.bukkit.Color
 import org.bukkit.Material
 import org.bukkit.NamespacedKey
 import org.bukkit.Registry
+import org.bukkit.Sound
 import org.bukkit.inventory.EquipmentSlot
 import org.bukkit.inventory.ItemRarity
 import org.bukkit.inventory.ItemStack
@@ -48,7 +49,7 @@ object Items {
   val EXPIRES = NamespacedKey("redbull", "expires")
   private val FLAVOUR = NamespacedKey("redbull", "flavour")
 
-  private val DRINK_SOUND = Key.key("minecraft:item.honey_bottle.drink")
+  private val DRINK_SOUND = Sound.ITEM_HONEY_BOTTLE_DRINK
   private val BILE_COLOR = Color.fromRGB(Colors.BILE)
   private val CRUDE_COLOR = Color.fromRGB(Colors.CRUDE_TAURINE)
 

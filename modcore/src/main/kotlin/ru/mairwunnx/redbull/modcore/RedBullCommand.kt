@@ -1,13 +1,14 @@
 package ru.mairwunnx.redbull.modcore
 
-import com.mojang.brigadier.arguments.IntegerArgumentType
-import com.mojang.brigadier.arguments.StringArgumentType
-import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.CommandDispatcher
+import com.mojang.brigadier.context.CommandContext
+import net.minecraft.commands.CommandPermissionLevels
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.commands.arguments.EntityArgument
+import net.minecraft.commands.arguments.IntegerArgument
+import net.minecraft.commands.arguments.StringArgument
+import net.minecraft.commands.suggestions.SuggestLiteralString
 import net.minecraft.network.chat.Component
 import net.minecraft.server.level.ServerPlayer
 import net.minecraft.util.Prediction
@@ -20,21 +21,21 @@ import java.util.Locale
  */
 object RedBullCommand {
   fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
-    val admin = Commands.hasPermission<CommandSourceStack>(Commands.LEVEL_GAMEMASTERS)
+    val admin = Commands.hasPermission<CommandSourceStack>(CommandPermissionLevels.LEVEL_GAMEMASTERS)
     dispatcher.register(
       Commands.literal("redbull")
         .executes { Menu.open(it.source.playerOrException); 1 }
         .then(
           Commands.literal("give").requires(admin).then(
-            Commands.argument("item", StringArgumentType.word())
-              .suggests { _, builder -> SharedSuggestionProvider.suggest(RedBullItems.all.mapNotNull(RedBullItems::idOf), builder) }
+            Commands.argument("item", StringArgument.word())
+              .suggests(SuggestLiteralString.suggestLiteral(*RedBullItems.all.mapNotNull(RedBullItems::idOf).toTypedArray()))
               .executes { give(it, it.source.playerOrException, 1) }
               .then(
                 Commands.argument("player", EntityArgument.player())
                   .executes { give(it, EntityArgument.getPlayer(it, "player"), 1) }
                   .then(
-                    Commands.argument("amount", IntegerArgumentType.integer(1, 64))
-                      .executes { give(it, EntityArgument.getPlayer(it, "player"), IntegerArgumentType.getInteger(it, "amount")) },
+                    Commands.argument("amount", IntegerArgument.integer(1, 64))
+                      .executes { give(it, EntityArgument.getPlayer(it, "player"), IntegerArgument.getInteger(it, "amount")) },
                   ),
               ),
           ),
@@ -56,7 +57,7 @@ object RedBullCommand {
   }
 
   private fun give(context: CommandContext<CommandSourceStack>, target: ServerPlayer, amount: Int): Int {
-    val id = StringArgumentType.getString(context, "item")
+    val id = StringArgument.getString(context, "item")
     val item = RedBullItems.create(id)
     if (item == null) {
       context.source.sendFailure(Component.translatable("redbull.command.unknown", id))

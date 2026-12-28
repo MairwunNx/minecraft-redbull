@@ -1,6 +1,6 @@
 # Red Bull: notes for AI agents
 
-A Paper 26.3 plugin, and NeoForge and Fabric 26.3 mods, that bring 26 real Red Bull cans into survival: bull bile from cows brews into crude taurine, a furnace evaporates it into taurine, a crafting table fills a can; cans with wings let the player glide; caffeine builds up, and above 100 the heart gives out. The owner, a Red Bull fan, dedicated it to the drink; the name stays “Red Bull”. README.md is the shop window and, without a wiki yet, the manual; README.RU.md is its Russian copy; MODRINTH.md is the store page. Moonlands, the owner's server (MairwunNx/minecraft), is where it runs.
+A Paper 26.4.1 plugin, and NeoForge and Fabric 26.4.1 mods, that bring 26 real Red Bull cans into survival: bull bile from cows brews into crude taurine, a furnace evaporates it into taurine, a crafting table fills a can; cans with wings let the player glide; caffeine builds up, and above 100 the heart gives out. The owner, a Red Bull fan, dedicated it to the drink; the name stays “Red Bull”. README.md is the shop window and, without a wiki yet, the manual; README.RU.md is its Russian copy; MODRINTH.md is the store page. Moonlands, the owner's server (MairwunNx/minecraft), is where it runs.
 
 ## Talking to the owner
 
@@ -104,7 +104,7 @@ What both mods share: the game without a loader, compiled against NeoForm's Mine
 - Chest cans go to any table under `chests/`, by the biome at the loot's origin. `/loot` takes the command's position as the origin, so test a biome with `execute positioned`.
 - The dev run's version is `0.0.0-dev`, since FML rejects `dev`.
 
-Both mods add the same things to the world the same way, since neither loader has an event for them in 26.3:
+Both mods add the same things to the world the same way, since neither loader has an event for them in 26.4.1:
 
 - **The wandering trader.** Trades are data since 26.x, and a wandering trader reads three fixed trade sets, so `WanderingTraderMixin` adds `Trades.pick`'s cans after them: `Trades.price` emeralds for one can, `Trades.MAX_USES` uses, 1 experience.
 - **Fishing.** The junk table rolls inside `gameplay/fishing`, where no loot modifier sees it, so its own pool takes an empty can (`Fishing.EMPTY_WEIGHT`) and an inline table of the 26 crumpled cans (`Fishing.CRUMPLED_WEIGHT`), beside the game's 110: Fabric through `LootTableEvents.MODIFY`, NeoForge through `LootTableLoadEvent` and `LootPoolAccessor`.
@@ -122,14 +122,14 @@ A new loader joins the same way: a module next to `paper` that takes core's clas
 
 - `./gradlew build` runs the tests and builds `paper/build/libs/redbull-paper-<version>.jar`, shaded and relocated under `ru.mairwunnx.redbull.libs`, `paper/build/pack/redbull-pack.zip`, and `neoforge/build/libs/redbull-neoforge-<version>.jar`. JDK 25; Gradle provisions it through the foojay resolver.
 - It also builds `fabric/build/libs/redbull-fabric-<version>.jar`, with modcore's and core's classes and assets inside, and runs the game tests on a real Fabric server (`./gradlew :fabric:runGameTest`), modcore's shared ones and Fabric's settings: drinking, the Caffeine effect after one, two, and three cans and its return after milk, the bed, the Wings effect (the launch, gliding with it and not without, no wear, the glide's vibrations, Slow Falling and `redbull.wings.gone` when it ends mid-flight, silence when it's taken on the ground), milk, the overdose through a totem and its death message in a fight, the settings, bull mode, the collection, the `/redbull` chest for players and admins, the commands, the creative tab, every crafting recipe, brewing, both furnaces, bile from cows, chest loot by biome in the game's chests and another mod's, the wandering trader's cans, cans among fishing junk and in a real catch, feathers only while gliding on Wings, each advancement when it's earned and not before, and what Allay's tools read of a player. It ends with “All 36 required tests passed”.
-- There is no MockBukkit for Paper 26.3; tests cover `core` and what in `paper` doesn't touch Bukkit (`MetricsCountsTest`, `TallyTest`). The rest runs on a real Paper. On NeoForge and Fabric, game tests drive a real server with a fake survival player.
+- There is no MockBukkit for Paper 26.4.1; tests cover `core` and what in `paper` doesn't touch Bukkit (`MetricsCountsTest`, `TallyTest`). The rest runs on a real Paper. On NeoForge and Fabric, game tests drive a real server with a fake survival player.
 
 ## Checking a change
 
 1. `./gradlew build`: the tests and the jar.
 2. A real Paper with the jar. On start the plugin builds every item through the game's codecs, so a component the game rejects fails here:
    ```sh
-   python3 -I .claude/scripts/paper_smoke.py --game 26.3 --plugin paper/build/libs/redbull-paper-dev.jar --plugin paper/build/libs/redbull-check.jar \
+   python3 -I .claude/scripts/paper_smoke.py --game 26.4.1 --plugin paper/build/libs/redbull-paper-dev.jar --plugin paper/build/libs/redbull-check.jar \
        --command "tick query" --command "tick query" --command "tick query" --command "tick query" \
        --expect "Red Bull dev is on: 26 cans, 23 recipes" --expect "Red Bull check passed"
    ```
@@ -141,8 +141,8 @@ A new loader joins the same way: a module next to `paper` that takes core's clas
    `./gradlew :neoforge:runServer` starts a dev server in `neoforge/run/`; it logs “Red Bull 0.0.0-dev is on: 26 cans, 23 recipes, 56 items” once every recipe parsed.
 4. A real Fabric server with the mod and its dependencies from Modrinth, and a real NeoForge server with the mod alone; each fails on any error about the mod (`neoforge_smoke.py` is Allay's, made like `fabric_smoke.py`):
    ```sh
-   python3 -I .claude/scripts/fabric_smoke.py --game 26.3 --mod fabric/build/libs/redbull-fabric-dev.jar --modrinth fabric-api --modrinth fabric-language-kotlin --expect "Red Bull dev is on: 26 cans, 23 recipes"
-   python3 -I .claude/scripts/neoforge_smoke.py --game 26.3 --mod neoforge/build/libs/redbull-neoforge-dev.jar --expect "Red Bull 0.0.0-dev is on: 26 cans, 23 recipes"
+   python3 -I .claude/scripts/fabric_smoke.py --game 26.4.1 --mod fabric/build/libs/redbull-fabric-dev.jar --modrinth fabric-api --modrinth fabric-language-kotlin --expect "Red Bull dev is on: 26 cans, 23 recipes"
+   python3 -I .claude/scripts/neoforge_smoke.py --game 26.4.1 --mod neoforge/build/libs/redbull-neoforge-dev.jar --expect "Red Bull 0.0.0-dev is on: 26 cans, 23 recipes"
    ```
    With Allay's jar beside it (`--jar` on Paper, `--mod` on the mods, the release's from `allay-ai/minecraft`, 6.33 or newer), the log must also say “Expansion Red Bull dev is on: 3 tools, 57 items, a prompt” on Paper and “… 3 tools, 56 items, a prompt” on the mods (`0.0.0-dev` on NeoForge), which have no winged can. With an older Allay, Red Bull logs “Allay is too old for Red Bull's tools and items: it needs Allay 6.33 or newer” instead and runs as before. A question needs Allay's backend: the tools' answers are `RedBullExpansionTest`'s, and `allaySeesCaffeineCrashAndCollection` checks what the mods hand them.
 5. The README's screenshots on a real Fabric client: `./gradlew :fabric:runClientGameTest` opens a 1280×720 window in English and saves `world.png` (the hotbar at noon), `effects.png` (Caffeine II and Wings beside the inventory), `collection.png` (`/redbull` for a player without operator rights), and `advancements.png` (Red Bull's tab) in `fabric/build/run/clientGameTest/screenshots/`. Copy them to `media/screenshots/` when the look changes.
@@ -159,7 +159,7 @@ Where the versions live, for `/update-deps` and `/update-minecraft` (both in `.c
 - The game: `io.papermc.paper:paper-api` (twice in `paper/build.gradle.kts`), `gameVersions` (Modrinth) and `platformVersions` (Hangar) there, `api-version` in `paper/src/main/resources/paper-plugin.yml`, and `min_format`/`max_format` in `paper/src/pack/pack.mcmeta` (the game's `resource_major` in its `version.json`).
 - NeoForge: `minecraft` and `neoforgeVersion` at the top of `neoforge/build.gradle.kts` (they also fill `neoforge.mods.toml` and Modrinth's `gameVersions`); ModDevGradle (`net.neoforged.moddev`) in the root `build.gradle.kts`. The versions list: `https://maven.neoforged.net/api/maven/versions/releases/net/neoforged/neoforge`.
 - Fabric: `minecraft`, `loader`, `fabricApi`, and `fabricKotlin` at the top of `fabric/build.gradle.kts` (the game version also goes into `fabric.mod.json` and Modrinth's `gameVersions` from there); Loom in the root `build.gradle.kts`. `fabric_smoke.py` takes the newest stable loader.
-- modcore: `neoFormVersion` in `modcore/build.gradle.kts` (NeoForm's `26.3-N`, the newest for the game) and Mixin's annotations (`net.fabricmc:sponge-mixin`, compile only, from Fabric's Maven in the root `build.gradle.kts`).
+- modcore: `neoFormVersion` in `modcore/build.gradle.kts` (NeoForm's `26.4.1-N`, the newest for the game) and Mixin's annotations (`net.fabricmc:sponge-mixin`, compile only, from Fabric's Maven in the root `build.gradle.kts`).
 - Allay's expansion API: `chat.allay:allay-expansion` in `core/build.gradle.kts`, compile only and for the tests, on major 2 (`chat.allay.expansion.v2`, Allay 6.33).
 - WorldAPI's expansion API: `com.mairwunnx:worldapi-expansion` in `paper/build.gradle.kts`, compile only and for the tests, on major 2 (`com.mairwunnx.worldapi.expansion.v2`, WorldAPI 4.5.0).
 - Java: `jvmToolchain` in every module, the foojay resolver in `settings.gradle.kts`, and CI's `setup-java`.

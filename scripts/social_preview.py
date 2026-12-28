@@ -28,7 +28,7 @@ LINES = [
     ("Red Bull", 13, (255, 255, 255), 64, 120),
     ("26 real cans to brew, find, and drink", 4, (0xFB, 0xCD, 0x00), 70, 290),
     ("Wiiings, caffeine, and a heart to mind", 4, (255, 255, 255), 70, 350),
-    ("Paper  Fabric  NeoForge  26.3", 4, (0xFD, 0x00, 0x46), 70, 470),
+    ("Paper  Fabric  NeoForge  26.4.1", 4, (0xFD, 0x00, 0x46), 70, 470),
 ]
 CANS = [("spring", 880, 60, 9), ("original", 990, 150, 12), ("cherry", 1150, 80, 9)]  # texture, x, y, scale
 BAND = [(1000, 0), (1180, 0), (900, HEIGHT), (720, HEIGHT)]  # the can's silver diagonal

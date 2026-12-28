@@ -3,9 +3,9 @@ plugins {
   id("net.fabricmc.fabric-loom")
 }
 
-val minecraft = "26.3"
+val minecraft = "26.4.1"
 val loader = "0.20.1"
-val fabricApi = "0.170.0+26.3"
+val fabricApi = "0.170.1+26.4.1"
 val fabricKotlin = "1.14.4+kotlin.2.5.0"
 
 base {

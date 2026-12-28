@@ -10,7 +10,7 @@ plugins {
 
 dependencies {
   implementation(project(":core"))
-  compileOnly("io.papermc.paper:paper-api:26.3.build.278-stable")
+  compileOnly("io.papermc.paper:paper-api:26.4.1.build.93-beta")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0")
   implementation("com.charleskorn.kaml:kaml:0.104.0")
   // bStats, shaded and relocated: it refuses to start under its own package.
@@ -20,7 +20,7 @@ dependencies {
   // Plan, when it's there, for its Plugins section.
   compileOnly("com.djrapitops:plan-api:5.9-R1.5")
 
-  testImplementation("io.papermc.paper:paper-api:26.3.build.278-stable")
+  testImplementation("io.papermc.paper:paper-api:26.4.1.build.93-beta")
   testImplementation("com.mairwunnx:worldapi-expansion:2.1.0")
   testImplementation(kotlin("test"))
   testImplementation(platform("org.junit:junit-bom:6.1.3"))
@@ -107,7 +107,7 @@ modrinth {
   versionName = "Red Bull ${project.version} for Paper"
   versionType = "release"
   uploadFile.set(tasks.shadowJar)
-  gameVersions.addAll("26.3")
+  gameVersions.addAll("26.4.1")
   loaders.addAll("paper", "purpur")
   // The release workflow writes the notes to a file; a local upload falls back to the GitHub release.
   changelog = (findProperty("changelogFile") as String?)?.let { rootProject.file(it).readText() }
@@ -135,7 +135,7 @@ hangarPublish {
     platforms {
       register(Platforms.PAPER) {
         jar = tasks.shadowJar.flatMap { it.archiveFile }
-        platformVersions = listOf("26.3")
+        platformVersions = listOf("26.4.1")
       }
     }
   }
