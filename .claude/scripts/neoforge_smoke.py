@@ -70,10 +70,11 @@ def neoforge(game, wanted, java):
     if not wanted:
         prefix = game + (".0." if game.count(".") == 1 else ".")
         versions = re.findall(r"<version>([^<]+)</version>", fetch(f"{MAVEN}/maven-metadata.xml").decode())
-        releases = [v for v in versions if v.startswith(prefix) and re.fullmatch(r"[\d.]+", v)]
+        # Any release counts, a beta too: a new game version runs NeoForge's betas first.
+        releases = [v for v in versions if v.startswith(prefix) and re.fullmatch(r"[\d.]+(-beta)?", v)]
         if not releases:
             sys.exit(f"NeoForge: no release for {game}")
-        wanted = max(releases, key=lambda v: [int(p) for p in v.split(".")])
+        wanted = max(releases, key=lambda v: [int(p) for p in v.removesuffix("-beta").split(".")])
     print(f"NeoForge {wanted} for {game}")
     home = os.path.join(CACHE, f"server-{wanted}")
     if not os.path.exists(os.path.join(home, "libraries", "net", "neoforged", "neoforge", wanted, "unix_args.txt")):
@@ -114,7 +115,7 @@ def free_port():
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--game", required=True, help="game version, like 26.3")
-    parser.add_argument("--neoforge", help="NeoForge version; the newest release for the game by default")
+    parser.add_argument("--neoforge", help="NeoForge version; the newest release for the game, a beta too, by default")
     parser.add_argument("--mod", action="append", default=[], help="a mod jar to test; repeat for more")
     parser.add_argument("--modrinth", action="append", default=[], help="a dependency from Modrinth, slug or slug:version")
     parser.add_argument("--command", action="append", default=[], help="a console command to run once the server is up")
